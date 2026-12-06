@@ -1,0 +1,7 @@
+source("R/00_setup.R")
+source("R/01_preprocessing.R")
+source("R/02_eda.R")
+source("R/03_regression_anova.R")
+source("R/04_arima_forecasting.R")
+source("R/05_machine_learning.R")
+source("R/06_factor_importance.R")
