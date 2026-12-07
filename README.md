@@ -23,7 +23,13 @@ Analysis of six months of hourly household electricity data (January to June 202
 2. Open `HOUSEHOLD ELEC PROJ 5004.Rproj`.
 3. Run `source("main.R")`. Missing packages are installed automatically.
 
+In VS Code, press `Ctrl+Shift+B` to run the **Run R project** task in `.vscode/tasks.json`. From a terminal, run `Rscript main.R` in the project folder.
+
 Figures are saved to `outputs/figures` and tables to `outputs/tables`.
+
+## Code style
+
+The code follows the tidyverse style guide and is checked with `lintr` using the settings in `.lintr` (line length 120). All charts share one colour palette and theme set in `R/00_setup.R`, and a fixed random seed (42) keeps the results reproducible.
 
 ## Packages
 
